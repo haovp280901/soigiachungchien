@@ -1,0 +1,6 @@
+{
+  "name": "Sói Già Chứng Khoán — STOCK WOLF",
+  "description": "Cổng thông tin phân tích vĩ mô, nghiên cứu cổ phiếu chuyên sâu, trung tâm đào tạo nhà đầu tư và hệ sinh thái giao dịch khép kín STOCK WOLF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
